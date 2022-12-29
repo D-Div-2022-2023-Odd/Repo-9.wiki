@@ -28,7 +28,7 @@ sl.no | objectives |
 -- | -- |
 1 | The machine should sow all types of seeds |
 2 | The machine should be portable |
-3 
+3 |it must be easy to handle by any one |
  
 
 
