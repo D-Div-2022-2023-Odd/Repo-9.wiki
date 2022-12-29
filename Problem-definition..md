@@ -9,12 +9,12 @@ after sowing the seeds. It must give the indication after the completion of seed
 
 sl.no | constraint |
  -- | -- | 
-1 | The budget if the model should be less than rs8000/- |
-2 | The model should be 1*1*1.5ft in dimensions |
-3 | The material of the model should of foam sheet |
-4 | The machine should give indication after sowing the seed |
+1 | The budget of the model should be cost efficient |
+2 | The dimensions of the seed sowing machine e must be 1*1* 1.5|
+3 |the material used while making the seed sowing model must be strong and light weight |
+4 | the machine shall notify if there is any kind of problem in the seed sowing machine |
 5 | The machine should dispense the water after sowing the seed |
-6 | The machine should cover the seed with help sliding plates after sowing the seed |
+6 |The machine must consist a sliding plate to cover the seed after sowing  |
 
 ## Problem Definition Version 1.
 
