@@ -16,11 +16,20 @@ sl.no | constraint |
 5 | The machine should dispense the water after sowing the seed |
 6 |The machine must consist a sliding plate to cover the seed after sowing  |
 
-## Problem Definition Version 1.
+## Problem Definition Version 1.2
 
 Design a automatic seed sowing machine , which is automatic and portable . The seed sowing machine should be user friendly .
-It should be safe to operate and should be perfect for user. The seed sowing machine should sow the all types of seeds.
-Machines should work 
+It should be safe to operate and should be perfect for user. The seed sowing machine should sow all types of seeds.
+The machine should be able to carry easily everywhere .
+
+## Identifying objectives
+
+sl.no | objectives |
+-- | -- |
+1 | The machine should sow all types of seeds |
+2 | The machine should be portable |
+3 
+ 
 
 
  
