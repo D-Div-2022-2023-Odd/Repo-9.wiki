@@ -19,6 +19,7 @@ sl.no | constraint |
 ## Problem Definition Version 1.
 
 Design a automatic seed sowing machine , which is automatic and portable . The seed sowing machine should be user friendly .
-It should be safe to operate and should be perfect for user. The seed sowing machine should sow the all types of seeds. 
+It should be safe to operate and should be perfect for user. The seed sowing machine should sow the all types of seeds.
+ 
 
 
