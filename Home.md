@@ -1,3 +1,1 @@
-Welcome to 
-![image](https://user-images.githubusercontent.com/119945464/213506538-ba5818cf-b02c-4ee2-81f0-9857b89d1954.png)
-the Repo-9 wiki!
+![Screenshot 2023-01-20 104527](https://user-images.githubusercontent.com/120158098/213622494-67814def-5bf0-41d7-85ff-87f828984a89.png)
