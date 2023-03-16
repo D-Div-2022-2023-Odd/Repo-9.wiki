@@ -5,6 +5,6 @@
 -- | used materials | replacable materials |
 -- |-- | -- |
 material | aracyllic sheet | foam sheet |
-total emobied energy | 115.128 | 1.95858 |
+total emobied energy | 115.128 | 89.567 |
 
 
