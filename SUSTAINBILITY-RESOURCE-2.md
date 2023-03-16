@@ -2,9 +2,9 @@
 
 # Comparasion of Replaceble material's :
 
-used materials | replacable materials |
-
-aracyllic sheet | foam sheet |
-
+-- | used materials | replacable materials |
+-- |-- | -- |
+material | aracyllic sheet | foam sheet |
+total emobied energy | 115.128 |  |
 
 
